@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Image</title>
+<style>
+  html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    margin: 0;
+    background: #111;
+  }
+  img {
+    display: block;
+    width: 100%;          /* full width on mobile */
+    max-width: 900px;     /* limit on desktop, change as you like */
+    height: auto;
+    margin: 0 auto;       /* center on desktop */
+    touch-action: pan-x pan-y pinch-zoom;  /* smooth scroll + pinch zoom */
+  }
+</style>
+</head>
+<body>
+  <img src="infographic.webp" alt="" decoding="async">
+</body>
+</html>
